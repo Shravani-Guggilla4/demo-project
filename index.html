@@ -1,0 +1,22 @@
+<h3>Welcome to my Home page</h3>
+<!--<a href="{% url 'aboutus' %}"> About us</a> <br>
+<a href="{% url 'serviceus' %}"> Service us</a> <br>
+<a href="{% url 'contactus' %}"> Contact us</a> <br>
+
+
+Name = {{name}}<br>
+Roll no ={{stud_id}}<br>
+Email ={{email_id}}<br>
+Branch ={{branch}}<br>
+Moble no ={{moble_no}}<br>
+Collage ={{collage_name}}<br>-->
+<!--Jinja pattern-->
+<!--Addition of 2 numbers-->
+<form action="{% url 'add' %}" method="POST">
+    {% csrf_token %}
+  <label for="fname">Enter First value:</label>
+  <input type="text" id="fname" name="fvalue1"><br><br>
+  <label for="lname">Enter Second value:</label>
+  <input type="text" id="lname" name="fvalue2"><br><br>
+  <input type="submit" value="Submit">
+</form>
